@@ -11,8 +11,5 @@
 # 顺序敏感：_redirects 逐行匹配，首条命中即生效，具体规则必须在前。
 
 # 1) 无尾斜杠 → 补 301（Cloudflare 不会给目录自动补斜杠，/xfwms 会 404）
-/xfwms        /xfwms/        301
 
 # 2) 前缀映射回根目录
-/xfwms/       /            200
-/xfwms/*      /:splat       200
